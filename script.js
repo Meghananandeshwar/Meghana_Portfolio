@@ -101,7 +101,8 @@ document.addEventListener("DOMContentLoaded", function () {
         "Python Developer",
         "AI & ML Enthusiast",
         "Front-End Developer",
-        "Technology Enthusiast"
+        "Technology Enthusiast",
+        "Data Analyst"
     ];
 
     let roleIndex = 0;
